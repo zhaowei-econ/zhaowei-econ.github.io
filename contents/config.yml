@@ -18,7 +18,7 @@ sections:
     nav: HOME
     title: Wei Zhao&ensp;|&ensp;赵玮
     href: '#page-top' # Default to '#<id>' if not specified
-  - id: publications
-    nav: PUBLICATIONS
-    title: PUBLICATIONS
+  - id: research
+    nav: RESEARCH
+    title: RESEARCH
     icon: bi-file-text-fill
