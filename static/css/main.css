@@ -192,6 +192,13 @@ section .main-body {
     color: var(--main-text-color);
 }
 
+/* Paper summaries are slightly smaller; existing line breaks stay intact. */
+section .main-body .paper-description {
+    font-size: 0.9em;
+    font-style: italic;
+    font-weight: 400;
+}
+
 section .main-body a:not(.btn) {
     color: var(--main-link-color);
     text-decoration-thickness: 1px;
