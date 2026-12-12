@@ -1,17 +1,50 @@
 #### Data and Algorithm
 - [Memory-based Algorithmic Collusion](https://xz-econ.github.io/Papers/MbAC.pdf) (with Hongye Liu and [Zhang Xu](https://xz-econ.github.io/)).  
   *Punishment Strategy can sustain algorithmic collusion in the long-run.*
+  
 - [Selling Training Data](https://365.kdocs.cn/l/ch0lEYHIDmrp) (with [Jingmin Huang](https://jingminhuangecon.github.io/) and [Renjie Zhong](https://www.renjiezhongecon.com/)).  
   *Pricing and design of supplementary dataset to improve performance of prediction model.*
+  
+- [Memoryless Algorithmic Collusion: Sure to Fail, Slow to Fall](https://365.kdocs.cn/l/ce8xU2qp9eOl) (with [Zhang Xu](https://xz-econ.github.io/)).  
+  *As the title suggests.*
+  - [MARL in General Competition Games](https://365.kdocs.cn/l/ccNgnC6DXARo) (with [Zhang Xu](https://xz-econ.github.io/)).  
+    *Only NE is stochastically Stable in general competition games, for epsilon-greedy memoryless Q-learning.*
+    
+ - [Artificial Intelligence, Data and Competition](https://365.kdocs.cn/l/cutf0Vnu3hYf) (with [Zhang Xu](https://xz-econ.github.io/) and [Mingsheng Zhang](https://mingsheng-zhang.github.io/)) **EJ'rr**.  
+   *AIs can collude through market allocation, while different allocation schemes emerge with different market segmentations.*
+   - [​A Note on Market Segmentation in Bertrand Competition](https://365.kdocs.cn/l/cpHhDYaCcF4U) (with [Zhang Xu](https://xz-econ.github.io/) and [Mingsheng Zhang](https://mingsheng-zhang.github.io/)).  
+     *Market segmentation cannot alleviate the competitive level of Bertrand competition.*
+     
+ - [Privacy Structure and Blackwell Frontier](https://365.kdocs.cn/l/cgcaJREheosk) (with [Zhang Xu](https://xz-econ.github.io/)).  
+   *The Blackwell frontier of general privacy structure can be linked to semi-chain.*
+   
+ - [Privacy-Constrained Signals](https://365.kdocs.cn/l/cvh7Xh9jRdb1) (with [Zhang Xu](https://xz-econ.github.io/)).  
+   *The characterization of feasible data queries subject to general privacy constraints.*
+   
+ - [Sell-side Research and Buy-side Agency Issue](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3957601) with ([Junli Zhao](https://junlizhao1.github.io/research/)).  
+   *Madated disclosure of sell-side research decreases its demand to alleviate moral hazard in buy-side research.*
+   
+ - [Dynamic Evaluation in Learning](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5388111).  
+   *Encouragement should be exclusively adopted to motivate learning.*
+   
+ - [Dynamic Contracting over Information](https://onlinelibrary.wiley.com/doi/full/10.3982/TE5056) (with Claudio Mezzetti, Ludovic Renou and Tristan Tomala) **TE'24**.  
+   *The optimal dynamic disclosure of single piece of information.*
 
+   
 #### Social Network
 
-- X. Yang, <strong>S. Li</strong>, A. Cao*, C. Wang*, Y. Liu, X. Bai, and Q. Niu (2024). Deep Transfer Learning for P-wave Arrival Identification and Automatic Seismic Source Location in Underground Mines. <strong>International Journal of Rock Mechanics and Mining Sciences</strong>. [[Paper]](https://doi.org/10.1016/j.ijrmms.2024.105888)
+- [Influence and Connectivity in Networks: A Generating Function Approach](https://arxiv.org/abs/2508.09492) (with [Yang Sun](https://sunyang.cv/) and [Junjie Zhou](https://zhoujunjie.weebly.com/)).  
+  *A systematic approach to cout walks in networks.*
 
-- <strong>S. Li</strong>, X. Yang*, A. Cao*, C. Wang, Y. Liu, Y. Liu, and Q. Niu (2024). SeisT: A Foundational Deep-Learning Model for Earthquake Monitoring Tasks. <strong>IEEE Transactions on Geoscience and Remote Sensing</strong>. [[Paper]](https://doi.org/10.1109/TGRS.2024.3371503) [[Code]](https://github.com/senli1073/SeisT)
+- [Public Goods Provision in Directed Networks: A Kernel Approach](https://arxiv.org/abs/2512.23193) (with [Jingmin Huang](https://jingminhuangecon.github.io/), [Yang Sun](https://sunyang.cv/) and Fanqi Xu).  
+  *NE of public goods game in directed network can be linked to kernel.*
 
-- A. Cao, X. Yang, C. Wang*, <strong>S. Li</strong>, Y. Liu, L. Dou, and Q. Niu (2023). High-Precision Phase Picking and Automatic Source Locating Method for Seismicity in Mines Based on Deep Transfer Learning. <strong>Journal of China Coal Society</strong>. [[Paper]](https://doi.org/10.13225/j.cnki.jccs.2023.0095)
+- [Sequential Network Design](https://arxiv.org/abs/2409.14136) (with [Yang Sun](https://sunyang.cv/) and [Junjie Zhou](https://zhoujunjie.weebly.com/)) **JET'26**.  
+  *Greedy algorithm leads to Quasi-complete graph.*
 
-- A. Cao, Y. Liu, X. Yang*, <strong>S. Li</strong>, C. Wang, X. Bai, and Y. Liu (2022). Physical Index and Data Fusion-Driven Method for Coal Burst Prediction in Time Sequence. <strong>Journal of China Coal Society</strong>. [[Paper]](https://doi.org/10.13225/j.cnki.jccs.2022.0680)
+- [Multi-agent Contracting with Network Externalities](https://onlinelibrary.wiley.com/doi/10.1111/iere.70125) (with [Yang Sun](https://sunyang.cv/)) **IER'26**.  
+  *The governance of social and monetary incentive at the same time.*
 
-- X. Yang, X. Yu, C. Zhang, <strong>S. Li</strong>, and Q. Niu (2021). MineGPS: Battery-Free Localization Base Station for Coal Mine Environment. <strong>IEEE Communications Letters</strong>. [[Paper]](https://doi.org/10.1109/LCOMM.2021.3081593)
+- [Relative Performance Evaluation in Spillover Networks](https://www.sciencedirect.com/science/article/abs/pii/S089982562400040X) (with [Yang Sun](https://sunyang.cv/)) **GEB'24**.
+
+- [Structural Interventions of Social Ties](https://onlinelibrary.wiley.com/doi/full/10.1111/iere.12639) (with [Yang Sun](https://sunyang.cv/) and [Junjie Zhou](https://zhoujunjie.weebly.com/)) **IER'23**.  
