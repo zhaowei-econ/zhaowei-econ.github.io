@@ -17,11 +17,16 @@
   </ul>
   </div>
 
-- <a href="https://365.kdocs.cn/l/cutf0Vnu3hYf" style="color: #808080;">Artificial Intelligence, Data and Competition</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a> and <a href="https://mingsheng-zhang.github.io/" style="color: #808080;">Mingsheng Zhang</a>) **EJ'rr**.  
-  *AIs can collude through market allocation, while different allocation schemes emerge with different market segmentations.*
-
-  - <a href="https://365.kdocs.cn/l/cpHhDYaCcF4U" style="color: #808080;">A Note on Market Segmentation in Bertrand Competition</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a> and <a href="https://mingsheng-zhang.github.io/" style="color: #808080;">Mingsheng Zhang</a>).  
-    *Market segmentation cannot alleviate the competitive level of Bertrand competition.*
+- <div>
+  <a href="https://365.kdocs.cn/l/cutf0Vnu3hYf" style="color: #808080;">Artificial Intelligence, Data and Competition</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a> and <a href="https://mingsheng-zhang.github.io/" style="color: #808080;">Mingsheng Zhang</a>) <strong>EJ'rr</strong>.<br>
+  <em>AIs can collude through market allocation, while different allocation schemes emerge with different market segmentations.</em>
+  <ul style="margin: 0.15em 0 0; padding-left: 1.5em;">
+    <li style="margin: 0;">
+      <a href="https://365.kdocs.cn/l/cpHhDYaCcF4U" style="color: #808080;">A Note on Market Segmentation in Bertrand Competition</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a> and <a href="https://mingsheng-zhang.github.io/" style="color: #808080;">Mingsheng Zhang</a>).<br>
+      <em>Market segmentation cannot alleviate the competitive level of Bertrand competition.</em>
+    </li>
+  </ul>
+  </div>
 
 - <a href="https://365.kdocs.cn/l/cgcaJREheosk" style="color: #808080;">Privacy Structure and Blackwell Frontier</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a>).  
   *The Blackwell frontier of general privacy structure can be linked to semi-chain.*
