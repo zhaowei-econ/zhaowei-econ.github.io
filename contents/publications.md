@@ -1,6 +1,8 @@
 #### Data and Algorithm
-- [Memory-based Algorithmic Collusion](https://xz-econ.github.io/Papers/MbAC.pdf) (with Hongye Liu and [Zhang Xu](https://xz-econ.github.io/)). 
-- <strong>S. Li</strong>*, X. Yang, S. M. Mousavi, A. Cao, K. Fan, Y. Liu, C. Wang, and Q. Niu. Learning Earthquake Wave Arrival Time Picking from Labels with Inaccuracies. <strong>Under Review</strong> [[Code]](https://github.com/senli1073/LaNCor)
+- [Memory-based Algorithmic Collusion](https://xz-econ.github.io/Papers/MbAC.pdf) (with Hongye Liu and [Zhang Xu](https://xz-econ.github.io/)).  
+  *Punishment Strategy can sustain algorithmic collusion in the long-run.*
+- [Selling Training Data](https://365.kdocs.cn/l/ch0lEYHIDmrp) (with [Jingmin Huang](https://jingminhuangecon.github.io/) and [Renjie Zhong](https://www.renjiezhongecon.com/)).  
+  *Pricing and design of supplementary dataset to improve performance of prediction model.*
 
 #### Social Network
 
