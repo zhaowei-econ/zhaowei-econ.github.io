@@ -8,12 +8,12 @@
 - [Memoryless Algorithmic Collusion: Sure to Fail, Slow to Fall](https://365.kdocs.cn/l/ce8xU2qp9eOl) (with [Zhang Xu](https://xz-econ.github.io/)).  
   *As the title suggests.*
   - [MARL in General Competition Games](https://365.kdocs.cn/l/ccNgnC6DXARo) (with [Zhang Xu](https://xz-econ.github.io/)).  
-    *Only NE is stochastically Stable in general competition games, for epsilon-greedy memoryless Q-learning.*
+    *Only NE is stochastically Stable in general competition games, for epsilon-greedy memoryless Q-learning.*  
     
  - [Artificial Intelligence, Data and Competition](https://365.kdocs.cn/l/cutf0Vnu3hYf) (with [Zhang Xu](https://xz-econ.github.io/) and [Mingsheng Zhang](https://mingsheng-zhang.github.io/)) **EJ'rr**.  
    *AIs can collude through market allocation, while different allocation schemes emerge with different market segmentations.*
    - [​A Note on Market Segmentation in Bertrand Competition](https://365.kdocs.cn/l/cpHhDYaCcF4U) (with [Zhang Xu](https://xz-econ.github.io/) and [Mingsheng Zhang](https://mingsheng-zhang.github.io/)).  
-     *Market segmentation cannot alleviate the competitive level of Bertrand competition.*
+     *Market segmentation cannot alleviate the competitive level of Bertrand competition.*  
      
  - [Privacy Structure and Blackwell Frontier](https://365.kdocs.cn/l/cgcaJREheosk) (with [Zhang Xu](https://xz-econ.github.io/)).  
    *The Blackwell frontier of general privacy structure can be linked to semi-chain.*
