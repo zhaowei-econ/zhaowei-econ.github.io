@@ -1,5 +1,5 @@
 #### Data and Algorithm
-
+- [Memory-based Algorithmic Collusion](https://xz-econ.github.io/Papers/MbAC.pdf) (with Hongye Liu and [Zhang Xu](https://xz-econ.github.io/)). 
 - <strong>S. Li</strong>*, X. Yang, S. M. Mousavi, A. Cao, K. Fan, Y. Liu, C. Wang, and Q. Niu. Learning Earthquake Wave Arrival Time Picking from Labels with Inaccuracies. <strong>Under Review</strong> [[Code]](https://github.com/senli1073/LaNCor)
 
 #### Social Network
