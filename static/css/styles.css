@@ -10909,6 +10909,315 @@ footer a:hover, footer a:active, footer a:focus {
   text-decoration: underline;
 }
 
+/* ======================================================================
+   Minimal academic theme
+   Keep this block after the original Bootstrap and theme rules.
+   Layout utilities, responsive navigation and semantic state colors remain
+   available. Existing inline link colors and nested-list spacing are kept.
+   ====================================================================== */
 
+:root {
+  --site-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", sans-serif;
+  --site-ink: #2d2d2d;
+  --site-muted: #707070;
+  --site-link: #808080;
+  --site-line: #e5e5e5;
+  --site-content-width: 68rem;
+  --bs-font-sans-serif: var(--site-font-sans);
+  --bs-body-font-family: var(--site-font-sans);
+  --bs-body-font-size: 1rem;
+  --bs-body-font-weight: 400;
+  --bs-body-line-height: 1.65;
+  --bs-body-color: var(--site-ink);
+  --bs-body-color-rgb: 45, 45, 45;
+  --bs-body-bg: #fff;
+  --bs-body-bg-rgb: 255, 255, 255;
+  --bs-primary: #3d3d3d;
+  --bs-primary-rgb: 61, 61, 61;
+  --bs-secondary: #707070;
+  --bs-secondary-rgb: 112, 112, 112;
+  --bs-light: #f8f8f8;
+  --bs-light-rgb: 248, 248, 248;
+  --bs-link-color: var(--site-link);
+  --bs-link-hover-color: #4d4d4d;
+  --bs-border-color: var(--site-line);
+  --bs-border-color-translucent: rgba(0, 0, 0, 0.1);
+  --bs-border-radius: 0.25rem;
+  --bs-border-radius-lg: 0.35rem;
+  --bs-gradient: none;
+}
 
+/* Typography: one font family and a restrained hierarchy. */
+body {
+  font-family: var(--site-font-sans);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--site-ink);
+  background-color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
 
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: var(--site-font-sans);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.85rem;
+}
+
+h1, .h1 { font-size: clamp(1.9rem, 3vw, 2.5rem); }
+h2, .h2 { font-size: clamp(1.4rem, 2vw, 1.65rem); }
+h3, .h3 { font-size: 1.3rem; }
+h4, .h4 { font-size: 1.15rem; }
+h5, .h5 { font-size: 1rem; }
+h6, .h6 { font-size: 0.95rem; }
+
+.font-alt {
+  font-family: var(--site-font-sans) !important;
+}
+
+.display-top,
+.display-1, .display-2, .display-3,
+.display-4, .display-5, .display-6 {
+  font-family: var(--site-font-sans);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.display-top, .display-1 { font-size: clamp(2rem, 4vw, 3rem); }
+.display-2 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); }
+.display-3 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); }
+.display-4 { font-size: clamp(1.7rem, 2.8vw, 2.25rem); }
+.display-5 { font-size: clamp(1.6rem, 2.4vw, 2rem); }
+.display-6 { font-size: clamp(1.5rem, 2vw, 1.75rem); }
+
+.lead {
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.text-gradient {
+  color: var(--site-ink);
+  background: none;
+  background-clip: border-box;
+  -webkit-background-clip: border-box;
+  -webkit-text-fill-color: currentColor;
+}
+
+/* Subtle underlines keep gray links identifiable without bright colors. */
+a {
+  color: var(--site-link);
+  text-decoration-color: #c9c9c9;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.17em;
+}
+
+a:not(.btn):hover,
+a:not(.btn):focus {
+  color: var(--bs-link-hover-color);
+  text-decoration-color: currentColor;
+}
+
+a:focus-visible {
+  outline: 2px solid #777;
+  outline-offset: 3px;
+}
+
+hr {
+  margin: 1.75rem 0;
+  color: var(--site-line);
+  opacity: 1;
+}
+
+/* A readable desktop width; Bootstrap's smaller breakpoints stay intact. */
+@media (min-width: 1200px) {
+  .container, .container-sm, .container-md, .container-lg, .container-xl {
+    max-width: var(--site-content-width);
+  }
+}
+
+@media (min-width: 1400px) {
+  .container-xxl { max-width: var(--site-content-width); }
+}
+
+aside,
+section {
+  padding-top: 2.75rem;
+  padding-bottom: 2.75rem;
+}
+
+/* Navigation retains Bootstrap collapse behavior and fixed positioning. */
+html { scroll-padding-top: 4.5rem; }
+
+#mainNav {
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+  background-color: #fff;
+  border-bottom: 1px solid var(--site-line);
+  box-shadow: none !important;
+}
+
+#mainNav .navbar-brand {
+  font-family: var(--site-font-sans);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--site-ink);
+}
+
+#mainNav .navbar-brand:hover,
+#mainNav .navbar-brand:active {
+  color: #555;
+}
+
+#mainNav .navbar-nav .nav-item .nav-link {
+  color: #707070;
+  font-weight: 400;
+  font-size: 0.95rem;
+}
+
+#mainNav .navbar-nav .nav-item .nav-link:hover,
+#mainNav .navbar-nav .nav-item .nav-link:focus,
+#mainNav .navbar-nav .nav-item .nav-link.active {
+  color: var(--site-ink);
+}
+
+#mainNav .navbar-nav .nav-item .nav-link.active {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+#mainNav .navbar-toggler {
+  padding: 0.55rem 0.75rem;
+  color: var(--site-ink);
+  border-color: #d5d5d5;
+  border-radius: 0.25rem;
+}
+
+/* Neutral buttons preserve hover, pressed, disabled and keyboard states. */
+.btn {
+  --bs-btn-font-family: var(--site-font-sans);
+  --bs-btn-font-weight: 500;
+  --bs-btn-border-radius: 0.25rem;
+  --bs-btn-box-shadow: none;
+}
+
+.btn-primary,
+.btn-secondary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #3d3d3d;
+  --bs-btn-border-color: #3d3d3d;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #282828;
+  --bs-btn-hover-border-color: #282828;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #202020;
+  --bs-btn-active-border-color: #202020;
+  --bs-btn-active-shadow: none;
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #707070;
+  --bs-btn-disabled-border-color: #707070;
+}
+
+.btn-outline-primary,
+.btn-outline-secondary {
+  --bs-btn-color: #555;
+  --bs-btn-border-color: #bdbdbd;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #3d3d3d;
+  --bs-btn-hover-border-color: #3d3d3d;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #282828;
+  --bs-btn-active-border-color: #282828;
+  --bs-btn-active-shadow: none;
+  --bs-btn-disabled-color: #888;
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: #d3d3d3;
+}
+
+.btn-primary, .btn-secondary,
+.btn-outline-primary, .btn-outline-secondary, .btn-link {
+  --bs-btn-focus-shadow-rgb: 90, 90, 90;
+  --bs-btn-focus-box-shadow: 0 0 0 0.2rem rgba(90, 90, 90, 0.25);
+}
+
+/* Remove ornamental card shadows without suppressing control focus rings. */
+.card {
+  --bs-card-border-color: var(--site-line);
+  --bs-card-border-radius: 0.25rem;
+  --bs-card-inner-border-radius: calc(0.25rem - 1px);
+  --bs-card-cap-bg: #fafafa;
+}
+
+.card.shadow,
+.card.shadow-sm,
+.card.shadow-lg {
+  box-shadow: none !important;
+}
+
+.user-photo {
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.user-photo img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* A light footer replaces the original dark marketing-style footer. */
+footer,
+footer.bg-black,
+footer.bg-dark,
+footer.bg-primary,
+footer.bg-secondary,
+footer.py-5 {
+  padding-top: 1.75rem !important;
+  padding-bottom: 1.75rem !important;
+  background-color: #fafafa !important;
+  color: var(--site-muted);
+  border-top: 1px solid var(--site-line);
+  font-size: 0.875rem;
+}
+
+footer .bg-black,
+footer .bg-dark,
+footer .bg-primary,
+footer .bg-secondary {
+  background-color: transparent !important;
+}
+
+footer.text-white,
+footer .text-white {
+  color: var(--site-ink) !important;
+}
+
+footer.text-white-50,
+footer .text-white-50 {
+  color: var(--site-muted) !important;
+}
+
+footer a {
+  color: var(--site-link);
+  text-decoration: none;
+}
+
+footer a:not(.btn):hover,
+footer a:not(.btn):active,
+footer a:not(.btn):focus {
+  color: #4d4d4d;
+  text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+  aside,
+  section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
