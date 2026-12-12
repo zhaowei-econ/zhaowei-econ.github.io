@@ -6,11 +6,16 @@
 - <a href="https://365.kdocs.cn/l/ch0lEYHIDmrp" style="color: #808080;">Selling Training Data</a> (with <a href="https://jingminhuangecon.github.io/" style="color: #808080;">Jingmin Huang</a> and <a href="https://www.renjiezhongecon.com/" style="color: #808080;">Renjie Zhong</a>).  
   *Pricing and design of supplementary dataset to improve performance of prediction model.*
 
-- <a href="https://365.kdocs.cn/l/ce8xU2qp9eOl" style="color: #808080;">Memoryless Algorithmic Collusion: Sure to Fail, Slow to Fall</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a>).  
-  *As the title suggests.*
-
-  - <a href="https://365.kdocs.cn/l/ccNgnC6DXARo" style="color: #808080;">MARL in General Competition Games</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a>).  
-    *Only NE is stochastically Stable in general competition games, for epsilon-greedy memoryless Q-learning.*
+- <div>
+  <a href="https://365.kdocs.cn/l/ce8xU2qp9eOl" style="color: #808080;">Memoryless Algorithmic Collusion: Sure to Fail, Slow to Fall</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a>).<br>
+  <em>As the title suggests.</em>
+  <ul style="margin: 0.15em 0 0; padding-left: 1.5em;">
+    <li style="margin: 0;">
+      <a href="https://365.kdocs.cn/l/ccNgnC6DXARo" style="color: #808080;">MARL in General Competition Games</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a>).<br>
+      <em>Only NE is stochastically Stable in general competition games, for epsilon-greedy memoryless Q-learning.</em>
+    </li>
+  </ul>
+  </div>
 
 - <a href="https://365.kdocs.cn/l/cutf0Vnu3hYf" style="color: #808080;">Artificial Intelligence, Data and Competition</a> (with <a href="https://xz-econ.github.io/" style="color: #808080;">Zhang Xu</a> and <a href="https://mingsheng-zhang.github.io/" style="color: #808080;">Mingsheng Zhang</a>) **EJ'rr**.  
   *AIs can collude through market allocation, while different allocation schemes emerge with different market segmentations.*
