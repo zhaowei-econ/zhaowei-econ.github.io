@@ -1,7 +1,7 @@
 #### Data and Algorithm
 
 - <a href="https://xz-econ.github.io/Papers/MbAC.pdf" target="_blank">Memory-based Algorithmic Collusion</a> (with <a href="https://hongyeliu-econ.github.io/" target="_blank">Hongye Liu</a> and <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
-  *AI can adapt to punishment strategy to sustain algorithmic collusion in the long-run.*
+  *AI can adapt to punishment strategy to sustain collusion in the long-run.*
 
 - <a href="https://www.renjiezhongecon.com/research/Selling_Training_Data.pdf" target="_blank">Selling Training Data</a> (with <a href="https://jingminhuangecon.github.io/" target="_blank">Jingmin Huang</a> and <a href="https://www.renjiezhongecon.com/" target="_blank">Renjie Zhong</a>).  
   *Pricing and design of supplementary dataset to improve performance of prediction model.*
