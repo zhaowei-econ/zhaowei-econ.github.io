@@ -1,27 +1,27 @@
 #### Data and Algorithm
 
-- <a href="https://xz-econ.github.io/Papers/MbAC.pdf" target="_blank">Memory-based Algorithmic Collusion</a> (with <a href="https://hongyeliu-econ.github.io/" target="_blank">Hongye Liu</a> and <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
+- <a href="https://arxiv.org/abs/2612.18408v1" target="_blank">Memory-based Algorithmic Collusion</a> (with <a href="https://hongyeliu-econ.github.io/" target="_blank">Hongye Liu</a> and <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
   *AI can adapt to punishment strategy to sustain collusion in the long-run.*
 
-- <a href="https://www.renjiezhongecon.com/research/Selling_Training_Data.pdf" target="_blank">Selling Training Data</a> (with <a href="https://jingminhuangecon.github.io/" target="_blank">Jingmin Huang</a> and <a href="https://www.renjiezhongecon.com/" target="_blank">Renjie Zhong</a>).  
+- <a href="https://arxiv.org/abs/2611.29971v1" target="_blank">Selling Training Data</a> (with <a href="https://jingminhuangecon.github.io/" target="_blank">Jingmin Huang</a> and <a href="https://www.renjiezhongecon.com/" target="_blank">Renjie Zhong</a>).  
   *Pricing and design of supplementary dataset to improve performance of prediction model.*
 
-- <a href="https://zhaowei-econ.github.io/papers/mac.pdf" target="_blank">Memoryless Algorithmic Collusion: Sure to Fail, Slow to Fall</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
+- <a href="https://arxiv.org/abs/2409.01147" target="_blank">Memoryless Algorithmic Collusion: Sure to Fail, Slow to Fall</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
   *As the title suggests.*
 
   - <a href="https://zhaowei-econ.github.io/papers/MARL_competition.pdf" target="_blank">MARL in General Competition Games</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
     *Only NE is stochastically Stable in general competition games, for epsilon-greedy memoryless Q-learning.*
 
-- <a href="http://zhaowei-econ.github.io/papers/AIDC.pdf" target="_blank">Artificial Intelligence, Data and Competition</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a> and <a href="https://mingsheng-zhang.github.io/" target="_blank">Mingsheng Zhang</a>) **EJ'rr**.  
+- <a href="https://arxiv.org/abs/2403.06150" target="_blank">Artificial Intelligence, Data and Competition</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a> and <a href="https://mingsheng-zhang.github.io/" target="_blank">Mingsheng Zhang</a>) **EJ'rr**.  
   *AIs can collude through market allocation, while different allocation schemes emerge with different market segmentations.*
 
-  - <a href="http://zhaowei-econ.github.io/papers/mkt_seg_bertrand.pdf" target="_blank">​A Note on Market Segmentation in Bertrand Competition</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a> and <a href="https://mingsheng-zhang.github.io/" target="_blank">Mingsheng Zhang</a>).  
+  - <a href="https://arxiv.org/abs/2608.07918v1" target="_blank">​A Note on Market Segmentation in Bertrand Competition</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a> and <a href="https://mingsheng-zhang.github.io/" target="_blank">Mingsheng Zhang</a>).  
     *Market segmentation cannot alleviate the competitive level of Bertrand competition.*
 
-- <a href="http://zhaowei-econ.github.io/papers/psbf.pdf" target="_blank">Privacy Structure and Blackwell Frontier</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
+- <a href="https://arxiv.org/abs/2511.10226" target="_blank">Privacy Structure and Blackwell Frontier</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
   *The Blackwell frontier of general privacy structure can be linked to semi-chain.*
 
-- <a href="http://zhaowei-econ.github.io/papers/pcs.pdf" target="_blank">Privacy-Constrained Signals</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
+- <a href="https://arxiv.org/abs/2511.21196" target="_blank">Privacy-Constrained Signals</a> (with <a href="https://xz-econ.github.io/" target="_blank">Zhang Xu</a>).  
   *The characterization of feasible data queries subject to general privacy constraints.*
 
 - <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3957601" target="_blank">Sell-side Research and Buy-side Agency Issue</a> with (<a href="https://junlizhao1.github.io/research/" target="_blank">Junli Zhao</a>).  
